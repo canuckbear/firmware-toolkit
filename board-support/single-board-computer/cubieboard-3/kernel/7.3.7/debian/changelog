@@ -1,0 +1,17 @@
+linux-kernel-cubieboard-3 (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:52:37 +0100
+
+linux-kernel-cubieboard-3 (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:52:37 +0100
+
+linux-headers-cubieboard-3 (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+ 
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:52:37 +0100
