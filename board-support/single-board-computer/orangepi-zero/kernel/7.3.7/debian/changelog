@@ -1,0 +1,17 @@
+linux-kernel-orangepi-zero (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:48:44 +0100
+
+linux-kernel-orangepi-zero (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:48:44 +0100
+
+linux-headers-orangepi-zero (7.3.7-1) unstable; urgency=medium
+
+  * Initial release.
+ 
+ -- William Bonnet <wbonnet@theitmakers.com>  Mon, 30 Nov 2026 20:48:44 +0100
